@@ -1,0 +1,494 @@
+{
+  "owner": "ahsantheman55-blip",
+  "pagesBase": "https://ahsantheman55-blip.github.io/ahsan-apps/",
+  "sections": [
+    "Pixel Interactor",
+    "Entertainment",
+    "Sanctuaries",
+    "Other tools",
+    "Academic"
+  ],
+  "entries": [
+    {
+      "section": "Pixel Interactor",
+      "title": "Pixel Interactor, Android APK, version 0.1.0",
+      "kind": "android",
+      "repo": "pixel-interactor",
+      "asset": "pixel-interactor-debug.apk"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Crease Rivals garden sound test",
+      "kind": "browser",
+      "repo": "crease-rivals-garden-sound",
+      "url": "https://ahsantheman55-blip.github.io/crease-rivals-garden-sound/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Open the playable Crease Rivals garden",
+      "kind": "browser",
+      "repo": "crease-rivals-garden-play",
+      "url": "https://ahsantheman55-blip.github.io/crease-rivals-garden-play/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Crease by Ear",
+      "kind": "browser",
+      "repo": "crease-by-ear",
+      "url": "https://ahsantheman55-blip.github.io/crease-by-ear/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Crease by Ear for Android, APK version 1.0.0",
+      "kind": "android",
+      "repo": "crease-by-ear-android-download",
+      "asset": "crease-by-ear-android-v1.apk"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Audio Racer, tilt-only test APK",
+      "kind": "android",
+      "repo": "audio-racer-test",
+      "asset": "audio-racer-test-debug.apk"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Imagined Speech",
+      "kind": "browser",
+      "repo": "imagined-speech",
+      "url": "https://ahsantheman55-blip.github.io/imagined-speech/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "The Last Bowman 2",
+      "kind": "browser",
+      "repo": "last-bowman-v2",
+      "url": "https://ahsantheman55-blip.github.io/last-bowman-v2/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "The Last Bowman, version 1",
+      "kind": "browser",
+      "repo": "last-bowman",
+      "url": "https://ahsantheman55-blip.github.io/last-bowman/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "F1 by Ear",
+      "kind": "browser",
+      "repo": "f1-by-ear",
+      "url": "https://ahsantheman55-blip.github.io/f1-by-ear/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "F1 by Ear 2",
+      "kind": "browser",
+      "repo": "f1-by-ear-v2",
+      "url": "https://ahsantheman55-blip.github.io/f1-by-ear-v2/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Felt by Ear, version 7",
+      "kind": "browser",
+      "repo": "felt-by-ear",
+      "url": "https://ahsantheman55-blip.github.io/felt-by-ear/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Felt by Ear for Android, based on version 7",
+      "kind": "android",
+      "repo": "felt-by-ear",
+      "asset": "felt-by-ear-android-debug.apk"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Tennis by Ear",
+      "kind": "browser",
+      "repo": "tennis-by-ear",
+      "url": "https://ahsantheman55-blip.github.io/tennis-by-ear/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Golf by Ear: Motion Edition",
+      "kind": "browser",
+      "repo": "golf-by-ear-motion",
+      "url": "https://ahsantheman55-blip.github.io/golf-by-ear-motion/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Golf by Ear",
+      "kind": "browser",
+      "repo": "golf-by-ear",
+      "url": "https://ahsantheman55-blip.github.io/golf-by-ear/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Desert Tanks: North Africa, 1940 to 1943",
+      "kind": "browser",
+      "repo": "desert-tanks",
+      "url": "https://ahsantheman55-blip.github.io/desert-tanks/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Desert Tanks: Motion Edition",
+      "kind": "browser",
+      "repo": "desert-tanks-motion",
+      "url": "https://ahsantheman55-blip.github.io/desert-tanks-motion/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Battle of the Atlantic: destroyer and U-boat",
+      "kind": "browser",
+      "repo": "battle-of-the-atlantic",
+      "url": "https://ahsantheman55-blip.github.io/battle-of-the-atlantic/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Gravity Well",
+      "kind": "browser",
+      "repo": "gravity-well",
+      "url": "https://ahsantheman55-blip.github.io/gravity-well/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Ultimate Pretty Chess: Walk Around the Test Board",
+      "kind": "browser",
+      "repo": "walk-around-test-board",
+      "url": "https://ahsantheman55-blip.github.io/walk-around-test-board/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Pretty Chess",
+      "kind": "browser",
+      "repo": "pretty-chess",
+      "url": "https://ahsantheman55-blip.github.io/pretty-chess/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Master Game Reader",
+      "kind": "browser",
+      "repo": "master-game-reader",
+      "url": "https://ahsantheman55-blip.github.io/master-game-reader/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Chess Browser, narrator version",
+      "kind": "browser",
+      "repo": "chess-browser",
+      "url": "https://ahsantheman55-blip.github.io/chess-browser/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "Chess Tutor",
+      "kind": "browser",
+      "repo": "chess-tutor",
+      "url": "https://ahsantheman55-blip.github.io/chess-tutor/"
+    },
+    {
+      "section": "Entertainment",
+      "title": "World Dance and Synth Studio",
+      "kind": "browser",
+      "repo": "world-dance-synth-studio",
+      "url": "https://ahsantheman55-blip.github.io/world-dance-synth-studio/"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "Cross-disciplinary Sanctuary",
+      "kind": "browser",
+      "repo": "combined-sanctuary",
+      "url": "https://ahsantheman55-blip.github.io/combined-sanctuary/"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "Cannot Resist Water",
+      "kind": "browser",
+      "repo": "cannot-resist-water",
+      "url": "https://ahsantheman55-blip.github.io/cannot-resist-water/"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "Waterways of the World, Android APK, version 1.0.0",
+      "kind": "android",
+      "repo": "waterways-of-the-world-android",
+      "asset": "waterways-of-the-world-v1.apk"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "Meditation Orb, Android APK",
+      "kind": "android",
+      "repo": "meditation-orb",
+      "asset": "meditation-orb-debug.apk"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "Ultimate Sanctuary, version 1",
+      "kind": "browser",
+      "repo": "ultimate-sanctuary",
+      "url": "https://ahsantheman55-blip.github.io/ultimate-sanctuary/"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "Cosmic Sanctuary, version 2",
+      "kind": "browser",
+      "repo": "cosmic-sanctuary-v2",
+      "url": "https://ahsantheman55-blip.github.io/cosmic-sanctuary-v2/"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "Night Fire Clock Ensemble",
+      "kind": "browser",
+      "repo": "night-fire-clock-ensemble",
+      "url": "https://ahsantheman55-blip.github.io/night-fire-clock-ensemble/"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "Clock Sanctuary",
+      "kind": "browser",
+      "repo": "clock-sanctuary",
+      "url": "https://ahsantheman55-blip.github.io/clock-sanctuary/"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "Sound Sanctuary",
+      "kind": "browser",
+      "repo": "sound-sanctuary",
+      "url": "https://ahsantheman55-blip.github.io/sound-sanctuary/"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "Sound Sanctuary Night Fire",
+      "kind": "browser",
+      "repo": "sound-sanctuary-night-fire",
+      "url": "https://ahsantheman55-blip.github.io/sound-sanctuary-night-fire/"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "City Sanctuary: London",
+      "kind": "browser",
+      "repo": "city-sanctuary",
+      "url": "https://ahsantheman55-blip.github.io/city-sanctuary/"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "Cityland Drift",
+      "kind": "browser",
+      "repo": "cityland-drift",
+      "url": "https://ahsantheman55-blip.github.io/cityland-drift/"
+    },
+    {
+      "section": "Sanctuaries",
+      "title": "Water Cycle Sanctuary, version 4",
+      "kind": "browser",
+      "repo": "water-cycle-sanctuary",
+      "url": "https://ahsantheman55-blip.github.io/water-cycle-sanctuary/"
+    },
+    {
+      "section": "Other tools",
+      "title": "Google Suite Accessibility Guide",
+      "kind": "browser",
+      "repo": "google-access-guide",
+      "url": "https://ahsantheman55-blip.github.io/google-access-guide/"
+    },
+    {
+      "section": "Other tools",
+      "title": "Umbrella Bot Framework",
+      "kind": "browser",
+      "repo": "umbrella-bot-framework",
+      "url": "https://ahsantheman55-blip.github.io/umbrella-bot-framework/"
+    },
+    {
+      "section": "Other tools",
+      "title": "Narration App",
+      "kind": "browser",
+      "repo": "narration-app",
+      "url": "https://ahsantheman55-blip.github.io/narration-app/"
+    },
+    {
+      "section": "Academic",
+      "title": "The Long Current: River Explorers After the Ice",
+      "kind": "browser",
+      "repo": "the-long-current",
+      "url": "https://ahsantheman55-blip.github.io/the-long-current/"
+    },
+    {
+      "section": "Academic",
+      "title": "The Human Pulpit",
+      "kind": "browser",
+      "repo": "sermons-the-human-pulpit",
+      "url": "https://ahsantheman55-blip.github.io/sermons-the-human-pulpit/sermon-library.html"
+    },
+    {
+      "section": "Academic",
+      "title": "Study Library",
+      "kind": "browser",
+      "repo": "study-library",
+      "url": "https://ahsantheman55-blip.github.io/study-library/"
+    },
+    {
+      "section": "Academic",
+      "title": "Famous Trials Audiobook",
+      "kind": "browser",
+      "repo": "famous-trials-audiobook",
+      "url": "https://ahsantheman55-blip.github.io/combined-sanctuary/apps/famous-trials/"
+    },
+    {
+      "section": "Academic",
+      "title": "On War by Ear",
+      "kind": "browser",
+      "repo": "on-war-by-ear",
+      "url": "https://ahsantheman55-blip.github.io/combined-sanctuary/apps/on-war-by-ear/"
+    },
+    {
+      "section": "Academic",
+      "title": "Famous Blind People Through History, Part 1: A Complete Little History",
+      "kind": "browser",
+      "repo": "combined-sanctuary",
+      "url": "https://ahsantheman55-blip.github.io/combined-sanctuary/apps/famous-blind-people-part-1/"
+    },
+    {
+      "section": "Academic",
+      "title": "Voices Across the Static: a history of world radio, by ear (newest)",
+      "kind": "browser",
+      "repo": "voices-across-the-static",
+      "url": "https://ahsantheman55-blip.github.io/voices-across-the-static/"
+    },
+    {
+      "section": "Academic",
+      "title": "The Lost Monk: a history of meditation, by ear",
+      "kind": "browser",
+      "repo": "the-lost-monk",
+      "url": "https://ahsantheman55-blip.github.io/the-lost-monk/"
+    },
+    {
+      "section": "Academic",
+      "title": "Education by Ear: the history of education and the great universities",
+      "kind": "browser",
+      "repo": "education-by-ear",
+      "url": "https://ahsantheman55-blip.github.io/education-by-ear/"
+    },
+    {
+      "section": "Academic",
+      "title": "AI voice samples",
+      "kind": "browser",
+      "repo": "ai-voice-sampler",
+      "url": "https://ahsantheman55-blip.github.io/ai-voice-sampler/"
+    },
+    {
+      "section": "Academic",
+      "title": "The Lost Library: Computer Science by Ear",
+      "kind": "browser",
+      "repo": "cs-by-ear",
+      "url": "https://ahsantheman55-blip.github.io/cs-by-ear/"
+    },
+    {
+      "section": "Academic",
+      "title": "Ice Age by Ear",
+      "kind": "browser",
+      "repo": "ice-age-by-ear",
+      "url": "https://ahsantheman55-blip.github.io/ice-age-by-ear/"
+    },
+    {
+      "section": "Academic",
+      "title": "The Last Light: Nuclear Apocalypse by Ear",
+      "kind": "browser",
+      "repo": "the-last-light",
+      "url": "https://ahsantheman55-blip.github.io/the-last-light/"
+    },
+    {
+      "section": "Academic",
+      "title": "Maths by Ear, version 4 (newest, shorter pauses)",
+      "kind": "browser",
+      "repo": "maths-by-ear-v4",
+      "url": "https://ahsantheman55-blip.github.io/maths-by-ear-v4/"
+    },
+    {
+      "section": "Academic",
+      "title": "Maths by Ear, version 3",
+      "kind": "browser",
+      "repo": "maths-by-ear-v3",
+      "url": "https://ahsantheman55-blip.github.io/maths-by-ear-v3/"
+    },
+    {
+      "section": "Academic",
+      "title": "Maths by Ear, version 2",
+      "kind": "browser",
+      "repo": "maths-by-ear-v2",
+      "url": "https://ahsantheman55-blip.github.io/maths-by-ear-v2/"
+    },
+    {
+      "section": "Academic",
+      "title": "Maths by Ear, version 1",
+      "kind": "browser",
+      "repo": "maths-by-ear",
+      "url": "https://ahsantheman55-blip.github.io/maths-by-ear/"
+    },
+    {
+      "section": "Academic",
+      "title": "History by Ear",
+      "kind": "browser",
+      "repo": "history-by-ear",
+      "url": "https://ahsantheman55-blip.github.io/history-by-ear/"
+    },
+    {
+      "section": "Academic",
+      "title": "Night Library, version 2",
+      "kind": "browser",
+      "repo": "night-library-v2",
+      "url": "https://ahsantheman55-blip.github.io/night-library-v2/"
+    },
+    {
+      "section": "Academic",
+      "title": "Night Library, version 1",
+      "kind": "browser",
+      "repo": "night-library",
+      "url": "https://ahsantheman55-blip.github.io/night-library/"
+    },
+    {
+      "section": "Academic",
+      "title": "Talking World Atlas",
+      "kind": "browser",
+      "repo": "talking-world-atlas",
+      "url": "https://ahsantheman55-blip.github.io/talking-world-atlas/"
+    },
+    {
+      "section": "Academic",
+      "title": "Road Crossing Trainer",
+      "kind": "browser",
+      "repo": "road-crossing-trainer",
+      "url": "https://ahsantheman55-blip.github.io/road-crossing-trainer/"
+    },
+    {
+      "section": "Academic",
+      "title": "Body Care Companion",
+      "kind": "browser",
+      "repo": "body-care-companion",
+      "url": "https://ahsantheman55-blip.github.io/body-care-companion/"
+    },
+    {
+      "section": "Academic",
+      "title": "Desert Victory Described",
+      "kind": "browser",
+      "repo": "desert-victory-described",
+      "url": "https://ahsantheman55-blip.github.io/desert-victory-described/"
+    }
+  ],
+  "excludeRepos": {
+    "ahsan-apps": "the list pages themselves",
+    "handoff": "a handoff document, not an application",
+    "github-bookmarks": "a list of GitHub repository pages, not an application",
+    "v3": "a temporary plain-text build brief",
+    "learned-questions-starter-set": "a starter set of questions, not an application",
+    "practical-orthopaedics-reference": "a reference collection with a copy button, not an application"
+  },
+  "excludeNamePatterns": [
+    "brief"
+  ],
+  "excludeTextPatterns": [
+    "design only",
+    "design-only",
+    "not a built app",
+    "concept brief",
+    "paste-ready",
+    "build brief"
+  ]
+}
